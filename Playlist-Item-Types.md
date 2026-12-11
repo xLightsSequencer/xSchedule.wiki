@@ -278,6 +278,8 @@ Runs a simple test pattern on a range of channels, for checking wiring and props
 | **Duration:** | Seconds to run the test. |
 | **Frame Duration:** | Seconds each pattern change is held for. |
 
+> **Known problem (2026.08):** the **Value 1**, **Value 2** (the default) and **Node-A-B-C-All** modes currently send nothing, so choose another mode. See [issue #57](https://github.com/xLightsSequencer/xSchedule/issues/57).
+
 For testing without building a playlist, see the test mode in [Main Window](Main-Window).
 
 ### Colour Organ
