@@ -9,11 +9,13 @@ xSchedule writes what it is doing to a log file called **xschedule_spdlog.log**.
 | Platform | Location |
 |---|---|
 | Windows | `%APPDATA%\xschedule_spdlog.log` (usually `C:\Users\<you>\AppData\Roaming\xschedule_spdlog.log`) |
-| Linux | `/tmp/xschedule_spdlog.log` |
+| Linux | `~/.local/state/xSchedule/xschedule_spdlog.log` (or `$XDG_STATE_HOME/xSchedule/` if you have set `XDG_STATE_HOME`) |
 
 To open it, use **Tools > View Log**. It opens in your default app for text files.
 
-On Linux, `/tmp` is usually emptied when the computer restarts. If you need the log from a problem, copy it somewhere else before rebooting.
+The Remote Falcon and SMS plugins write their own logs (`RemoteFalcon_spdlog.log`, `xSMSDaemon_spdlog.log`) in the same folder.
+
+Versions before 2026.09 wrote the Linux log to `/tmp`, which is usually emptied when the computer restarts.
 
 ### What's in the log
 
