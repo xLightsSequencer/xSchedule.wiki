@@ -62,7 +62,7 @@ These buttons only make sense in the xSchedule window, so they are not shown on 
 
 ## Hot keys
 
-Choose a letter, a digit or space in **Hot Key:** and pressing that key while the xSchedule window is active runs the button, just as clicking it would. Only one button should use each key.
+Choose a letter, a digit or space in **Hot Key:** and pressing that key while the xSchedule window is active runs the button, just as clicking it would. Press the key on its own: Shift and Caps Lock make no difference, and with Ctrl or Alt held the key does not press the button. Keys typed into the playlist filter box go into the box, not to hot keys. Only one button should use each key.
 
 Hot keys work for buttons that are hidden (see below), so you can have keyboard-only actions that don't clutter the button area.
 
