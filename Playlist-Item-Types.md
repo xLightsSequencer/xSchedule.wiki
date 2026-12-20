@@ -221,7 +221,7 @@ Draws text on a [matrix](Matrices): a song title, a message, the time, or a coun
 |---|---|
 | **Name:** | Name shown in the tree. The "Set current text" command finds a Text item by this name to change its text while it plays. |
 | **Matrix:** | The matrix to draw on. Set matrices up first in Edit > Matrices. |
-| **Type:** | **Normal**: shows the text. **Countdown**: counts down to a date and time. **Countdown Seconds**: counts down a number of seconds. **File Read**: shows the contents of a text file. |
+| **Type:** | **Normal**: shows the text. **Countdown**: counts down to a date and time. **Countdown Seconds**: counts down a number of seconds. **File Read**: shows the contents of a text file, read again every second, so changes to the file show up within a second. |
 | **Text:** | Depends on **Type:**. The label changes to **Text**, **To Date/Time**, **Seconds** or **File Path** to match. |
 | **Format:** | What to display, using variables (see below). Hover over it for the full list for the chosen type. |
 | **Font:** | Font, size and text colour. |
