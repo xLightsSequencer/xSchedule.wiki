@@ -200,7 +200,7 @@ Listens for Art-Net DMX data on the network and watches one channel of one unive
 
 | Setting | Meaning |
 |---|---|
-| Universe: | The Art-Net universe to watch. |
+| Universe: | The Art-Net universe to watch (0-32767), counted the way xLights numbers Art-Net universes: Net x 256 + Sub-Net x 16 + Universe. |
 | Channel: | The channel within that universe (1-512). |
 | Test: | How the value is tested; see [Test conditions](#test-conditions). |
 | Value: | The value the test compares against (0-255). Not used by **On Change** and **Continuous**. |
