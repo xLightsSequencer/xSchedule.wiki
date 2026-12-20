@@ -17,7 +17,7 @@ Many commands need parameters, such as a playlist name, a step name or a number.
 
 - Several parameters are separated by commas, for example `Main Show,Jingle Bells`. In a Run Command item each parameter has its own box instead.
 - If a value itself contains a comma, write it as `\,`.
-- Playlist and schedule names are not case sensitive (except for "Activate/Deactivate specified schedule", which need the exact name).
+- Playlist and schedule names are not case sensitive.
 - In the Button Details dialog, hovering over **Parameters:** shows what the chosen command expects.
 
 In the tables below:
@@ -142,8 +142,8 @@ See [Playlists](Playlists) for what a background playlist is.
 
 | Command | Parameters | What it does |
 |---|---|---|
-| Activate specified schedule | `<schedule>` | Enables every schedule with that exact name. |
-| Deactivate specified schedule | `<schedule>` | Disables every schedule with that exact name. |
+| Activate specified schedule | `<schedule>` | Enables every schedule with that name. |
+| Deactivate specified schedule | `<schedule>` | Disables every schedule with that name. |
 | Activate all schedules | none | Enables all schedules. |
 | Deactivate all schedules | none | Disables all schedules. |
 | Restart selected schedule | none | Restarts the schedule selected in the xSchedule window from the start of its playlist, using its latest settings. Useful after editing a schedule. Only works from the xSchedule window. |
