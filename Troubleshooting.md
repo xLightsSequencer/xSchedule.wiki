@@ -64,6 +64,12 @@ Versions before 2026.08 kept these settings in the Windows registry. The first t
 
 To start again with fresh settings, run xSchedule with the `-w` option (see [Installation](Installation#command-line-options)). This doesn't touch your show folder.
 
+## My playlists and schedules are gone
+
+If the bottom of the main window says "xlights.xschedule could not be read", the show file is damaged. Don't save. Use **File > Restore from Backup...** instead: see [Backups](Backups#if-the-show-file-cant-be-read).
+
+Otherwise, check the show folder at the bottom of the main window is the one you expect, and change it with **File > Select Show Folder** if not.
+
 ## The lights don't come on
 
 Work through these in order.

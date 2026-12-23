@@ -238,7 +238,7 @@ Along the bottom of the window:
 
 | Item | Meaning |
 |---|---|
-| Show folder | The show folder in use. Normal text when it matches xLights' folder; **orange bold** when it is different; **red** with ": Missing xlights_networks.xml" when the folder has no controller setup. |
+| Show folder | The show folder in use. Normal text when it matches xLights' folder; **orange bold** when it is different; **red** with ": Missing xlights_networks.xml" when the folder has no controller setup, or with "xlights.xschedule could not be read" when the show file is damaged (see [Backups](Backups#if-the-show-file-cant-be-read)). |
 | Address | This PC's IP address and the web server port, for example `192.168.1.20:80`. Use this in a phone's browser to reach the [Web Interface](Web-Interface). |
 | Mode warning | **Remote** or **Test** in red when xSchedule is in remote or test mode. |
 | **Packets/Sec:** | How many data packets per second xSchedule is sending to your controllers. 0 means nothing is being sent. |

@@ -57,6 +57,16 @@ If there are no backups yet, the window says "There are no backups yet. One is k
 
 **Open Backup Folder** opens the xScheduleBackups folder in your file manager, for example to copy a backup somewhere safe. **Close** closes the window without restoring.
 
+## If the show file can't be read
+
+If **xlights.xschedule** is damaged (for example by a power cut while it was being written), xSchedule opens without your playlists and schedules, and the bottom of the main window shows in red:
+
+> xlights.xschedule could not be read. Use File > Restore from Backup.
+
+Your backups are not affected. Restore the newest one that shows the number of playlists and schedules you expect.
+
+If you save before restoring, xSchedule asks whether to replace the damaged file with what is open now. Choose **No** to leave the file alone. If you choose **Yes**, the damaged file is kept as a backup first.
+
 ## Tips
 
 - After restoring, check the [Upcoming](Main-Window#upcoming-tab) and [Calendar](Main-Window#calendar-tab) tabs to make sure the schedules are what you expect.
