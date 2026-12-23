@@ -47,7 +47,7 @@ For each step that is playing, the FPP modes send the name of the step's FSEQ fi
 
 Art-Net and MIDI timecode count from the start of the playlist, not from the start of each song, so a remote must have the same playlist with the same step lengths to land on the right song. Two settings change this:
 
-- **Use Song#:MM:SS timecode format** in [Options](Options): the hours part of the timecode carries the step's position in the playlist (the first step is 0) and the minutes, seconds and frames carry the time within that step. This only applies to Art-Net and MIDI timecode.
+- **Use Song#:MM:SS timecode format** in [Options](Options): the hours part of the timecode carries the step's position in the playlist (the first step is 0) and the minutes, seconds and frames carry the time within that step. If the MIDI timecode offset is an hour or more, its whole hours are added to the step's position, so set the same offset on the master and the remote. This only applies to Art-Net and MIDI timecode.
 - **Time Code Override** on a playlist step (see [Playlists](Playlists)): with it ticked, the step's **Base Time** is added to the Art-Net and MIDI timecode sent while that step plays. Use it to move a song to the timecode the receiving system expects.
 
 The OSC master sends the time within the current step; see [Configure OSC](#configure-osc).

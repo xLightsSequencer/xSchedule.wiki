@@ -83,7 +83,7 @@ Holidays that are not specific to one country (for example New Year's Day, Valen
 | **Every nth day:** | Run only on every nth day (1 to 14). 1 means every day. |
 | **Offset** | Which day of the cycle to run on (0 up to n-1). The date beside it shows the next date that matches. |
 
-Every nth day counts days from the start of the calendar year, so the pattern restarts on 1 January.
+Every nth day counts days from 1 January of the year the season starts, and carries on through New Year, so a season from November to January keeps its pattern.
 
 A schedule that runs past midnight belongs to the night it **started**. A Friday and Saturday schedule from 17:00 to 00:30 runs into early Saturday and early Sunday morning, not early Friday. The days of the week, every nth day and skip dates are all checked against the night the show started.
 
@@ -234,7 +234,7 @@ Hover over a night or a bar for details: the time range, playlist and priority o
 
 ### A night, step by step
 
-Opening a night shows a window titled with the date. It works out what will play that night, step by step, from your schedules and the lengths of the steps in their playlists. It is a prediction: steps played in random order (Shuffle) are shown in playlist order.
+Opening a night shows a window titled with the date. It works out what will play that night, step by step, from your schedules and the lengths of the steps in their playlists. It is a prediction: steps played in random order (Shuffle) are shown in playlist order. [Branch](Playlist-Item-Types#branch) steps are followed: the list shows the step the branch picks, and steps from a playlist it plays are marked "Branch: from playlist" and its name.
 
 At the top are any **findings**, timing problems for the night:
 

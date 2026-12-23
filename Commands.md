@@ -92,7 +92,7 @@ A stopped schedule stays stopped until its off time. See [Schedules](Schedules#r
 | Jump to specified step in current playlist at the end of current step | `<step>` | **(needs playing)** Jumps to the named step when the current step finishes. |
 | Jump to random step in current playlist | none | **(needs playing)** Jumps to a randomly chosen step (not a start-only or end-only step). |
 | Add n Seconds To Current Step Position | `<n>` | **(needs playing)** Moves forward n seconds in the current step (back, if n is negative). |
-| Set step position | `<n>` | **(needs playing)** Moves to a point in the current step, where 0 is the start and 255 the end. |
+| Set step position | `<n>` | **(needs playing)** Moves to a point in the current step, where 0 is the start and 255 the end. Values outside that range are taken as 0 or 255. |
 | Set step position ms | `<n>` | **(needs playing)** Moves to n milliseconds into the current step. |
 
 ## Playlist modes
@@ -188,7 +188,7 @@ See [Matrices](Matrices) for setting up matrices for text.
 | Stop test mode | none | Leaves test mode. |
 | Set mode | `<mode>\|<mode>\|...` | Sets xSchedule's sync mode: Standalone, Test, Master_FPPUnicast, Master_FPPUnicastCSV, Master_FPPBroadcast, Master_Artnet, Master_MIDI, Master_OSC, Remote_FPP, Remote_FPPCSV, Remote_Artnet, Remote_MIDI, Remote_OSC or Remote_SMPTE. You can combine several master modes but only one remote mode. FPP multicast master can only be chosen in the xSchedule window. See [Synchronisation](Synchronisation). |
 | Set frame interval to ms | `<n>` | **(needs playing)** Plays frames every n milliseconds (15 to 10000), overriding the sequence's frame rate. 0 goes back to the sequence's own rate. |
-| Adjust frame interval by ms | `<n>` | **(needs playing)** Changes the frame interval by n milliseconds. Reaching 0 goes back to the sequence's own rate. |
+| Adjust frame interval by ms | `<n>` | **(needs playing)** Changes the frame interval by n milliseconds. Reaching 0 goes back to the sequence's own rate; anything else is kept between 15 and 10000. |
 
 ## Plugins
 
@@ -207,7 +207,7 @@ See [Plugins](Plugins).
 |---|---|---|
 | Run command at end of current step | `<command>,<parameters>` | **(needs playing)** Runs another command when the current step finishes, rather than straight away. Everything after the first comma is that command's parameters, for example `Play specified playlist,Finale`. |
 | Run process | `<playlist>,<step>,<run process item>` | Runs a Run Process item from a playlist without interrupting what is playing. Useful for scripts. |
-| PressButton | `<button label>` | Runs a user [button](Buttons)'s command, as if it were pressed. Used by the web interface. Not offered for buttons or events. |
+| PressButton | `<button label>` | Runs a user [button](Buttons)'s command, as if it were pressed. Used by the web interface. Not offered for buttons or events. Buttons that press each other in a loop fail with an error. |
 | Save schedule | none | Saves the show (as **File > Save** does). |
 | Change show folder | `<folder>` | Switches xSchedule to another show folder, if it exists. Blank reloads the current show folder. |
 | Bring to foreground | none | Brings the xSchedule windows to the front on the show computer. Not offered for buttons or events. |
